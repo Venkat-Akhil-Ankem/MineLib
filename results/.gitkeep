@@ -1,0 +1,3 @@
+# This directory stores solver output files.
+# JSON result files are ignored by git (see .gitignore).
+# Benchmark plots (.png) can be committed if desired.

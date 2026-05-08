@@ -1,0 +1,41 @@
+# ─── Core Scientific Stack ───────────────────────────────────────────────────
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
+
+# ─── Optimization ─────────────────────────────────────────────────────────────
+pulp>=2.7.0              # MIP modelling (CBC solver bundled)
+networkx>=3.1            # Graph algorithms for precedence
+# ortools>=9.6           # Uncomment for Google OR-Tools
+# gurobipy              # Uncomment if Gurobi is installed
+
+# ─── Visualization ────────────────────────────────────────────────────────────
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+pyvista>=0.42.0          # 3D block model visualization (optional)
+
+# ─── Utilities ────────────────────────────────────────────────────────────────
+pyyaml>=6.0              # Config files
+tqdm>=4.65.0             # Progress bars
+click>=8.1.0             # CLI
+loguru>=0.7.0            # Structured logging
+rich>=13.0.0             # Pretty terminal output
+
+# ─── Data & IO ────────────────────────────────────────────────────────────────
+requests>=2.31.0         # Downloading datasets
+joblib>=1.3.0            # Parallel computation / caching
+
+# ─── Testing ──────────────────────────────────────────────────────────────────
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# ─── Notebooks ────────────────────────────────────────────────────────────────
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+
+# ─── Machine Learning (Phase 2 — install when ready) ─────────────────────────
+# scikit-learn>=1.3.0
+# torch>=2.0.0
+# torch-geometric>=2.3.0   # Graph Neural Networks
+# stable-baselines3>=2.0   # Reinforcement Learning

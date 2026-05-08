@@ -1,0 +1,38 @@
+# ─── Default Solver Configuration ────────────────────────────────────────────
+# configs/default.yaml
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  instances_dir: "data/instances"
+
+logging:
+  level: "INFO"          # DEBUG | INFO | WARNING | ERROR
+  log_to_file: false
+  log_dir: "logs"
+
+solvers:
+  # MIP solver backend: "cbc" | "gurobi" | "cplex" | "glpk"
+  mip_backend: "cbc"
+  time_limit_seconds: 3600
+  mip_gap: 0.01          # 1% optimality gap tolerance
+
+  upit:
+    algorithm: "maxflow"   # "maxflow" | "mip"
+
+  cpit:
+    algorithm: "mip"
+    lp_relaxation: true   # Solve LP relaxation for upper bound first
+
+  pcpsp:
+    algorithm: "sliding_window"   # "mip" | "greedy" | "sliding_window" | "local_search"
+    window_size: 5         # Periods in sliding window heuristic
+    n_local_search_iters: 100
+
+npv:
+  discount_rate: 0.10      # 10% annual discount rate
+
+results:
+  output_dir: "results"
+  save_solution: true
+  save_log: true
